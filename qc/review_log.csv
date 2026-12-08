@@ -1,0 +1,5 @@
+image,issue,status,reason,reviewer
+d22_wb01.jpg,Độ chính xác mốc Pose,open,Ảnh tối. Cần người review xác nhận các mốc đầu và khớp đã ước lượng.,
+d22_wb05.jpg,Phạm vi Pose cho box person số 7,open,Tay cầm ghế trẻ che phần mặt. Chưa đủ căn cứ xác định mốc đầu ID 1–5. Giữ box OMS.,
+d22_wb11.jpg,E_SEAT_LAYOUT,open,Bản xuất CVAT hiện đặt S1 cho box person. Cần xác định vị trí hông trên ảnh để chọn ghế hợp lệ.,
+d22_wb14.jpg,R_DUP_SEAT,open,Bản xuất CVAT có hai person cùng ghế S3. Cần đối chiếu ảnh và bản gán trước khi kết luận.,
