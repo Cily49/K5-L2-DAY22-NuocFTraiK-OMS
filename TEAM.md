@@ -11,10 +11,10 @@
 
 | STT | Họ tên | MSSV | Vai trò và phần việc |
 |---:|---|---|---|
-| 1 | Lê Tiến Bình | 2A202603346 | A · OMS `wb01–wb05`; Pose `wb01`, `wb03`, `wb04`, `wb05`; review OMS `wb11`, `wb13` và Pose `wb13`; xuất XML, chạy checker và kiểm bài nộp. |
-| 2 | Trần Thu Huyền | 2A202603274 | D · OMS `wb16–wb20`; gán độc lập OMS `wb11`, `wb13`, `wb15` và Pose `wb13`; review OMS và Pose `wb08`, Pose `wb20`; tổng hợp phiếu QC. |
-| 3 | Chu Tuấn Ngọc | 2A202603234 | B · OMS `wb06–wb10`; Pose `wb08`, `wb09`, `wb13`, `wb20`; review OMS `wb15`, `wb17`. |
-| 4 | Ninh Hải Nam | 2A202603276 | C · OMS `wb11–wb15`; gán độc lập OMS `wb08`, `wb17` và Pose `wb08`, `wb20`; đối chiếu manifest và bàn giao bản gán độc lập. |
+| 1 | Lê Tiến Bình | 2A202603346 | A · Bàn giao XML lượt đầu và bản đã review cho OMS `wb01–wb05` và Pose `wb01`, `wb03`, `wb04`, `wb05`. Ghi nhận ca Pose khó `wb01`, `wb05` trong review log. Phụ trách review OMS `wb11`, `wb13`, Pose `wb13` và đầu mối xuất, kiểm hồ sơ nộp. |
+| 2 | Trần Thu Huyền | 2A202603274 | D · Sửa prelabel OMS `wb16–wb20`, bàn giao ZIP QC và XML đã xử lý box trùng. Gán độc lập OMS `wb11`, `wb13`, `wb15`; kiểm phạm vi Pose độc lập `wb13`. Đối chiếu OMS và Pose `wb08`, Pose `wb20` từ bản Ngọc và Nam; tổng hợp phiếu QC và review log nhóm. |
+| 3 | Chu Tuấn Ngọc | 2A202603234 | B · Bàn giao OMS `wb06–wb10`, Pose `wb08`, `wb09`, `wb13`, `wb20` và bảng QC phần mình. Ghi ảnh `wb13` chưa đủ căn cứ gán skeleton. Phụ trách review OMS `wb15`, `wb17`. |
+| 4 | Ninh Hải Nam | 2A202603276 | C · Bàn giao OMS đã sửa prelabel `wb11–wb15`, OMS độc lập `wb08`, `wb17` và Pose độc lập `wb08`, `wb20`. Đối chiếu manifest, chạy checker và ghi tám mục QC trong báo cáo cá nhân. |
 | 5 | | | |
 
-Giữ các cột của bảng để lệnh tự kiểm đối chiếu MSSV. Nhóm 4 người để trống hàng số 5. Mỗi thành viên nộp một [báo cáo cá nhân](report/team/MSSV_HoTen.md). Trưởng nhóm kiểm danh sách thành viên, báo cáo và tag trước khi nộp.
+Hồ sơ nhóm gồm bốn XML trong `exports/`, [phiếu QC](qc/qc_form.csv), [review log](qc/review_log.csv), [báo cáo nhóm](report/team/group_report.md) và bốn báo cáo cá nhân trong `report/team/`. Bình kiểm commit và tag theo [hướng dẫn nộp](SUBMISSION.md).

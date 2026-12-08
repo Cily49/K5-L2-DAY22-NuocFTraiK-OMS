@@ -1,0 +1,9 @@
+﻿item,question,answer,evidence,reviewer
+1,Mọi person kể cả trẻ đã có box?,yes,Đối chiếu các bản bàn giao. Trẻ wb13 S3 và wb17–wb20 có box person. Các box trẻ trùng ở wb17 wb18 wb20 đã loại.,Trần Thu Huyền (tổng hợp QC nhóm có hỗ trợ đối chiếu)
+2,Mọi child_seat kể cả ghế trống đã có box?,yes,wb06 wb07 wb16 wb17 wb20 có box ghế trẻ trống. wb18 giữ box ghế S5 đã thu gọn.,Trần Thu Huyền (tổng hợp QC nhóm có hỗ trợ đối chiếu)
+3,Seat đúng seat map và trùng ghế có lý do?,yes,wb11 đã dùng S3 và S5. wb14 giữ một người ở S3. Pose wb08 và wb20 khớp seat của box OMS.,Trần Thu Huyền (tổng hợp QC nhóm có hỗ trợ đối chiếu)
+4,Age có căn cứ và ca nghi trẻ đã can_review?,yes,Tám box trẻ ở wb04 wb05 wb08 wb13 wb15 wb17 wb18 wb20 đều bật can_review. Checker chỉ báo R_PENDING cho các box này.,Trần Thu Huyền (tổng hợp QC nhóm có hỗ trợ đối chiếu)
+5,Belt khớp bằng chứng nhìn thấy?,yes,wb08 trẻ dùng unknown vì cánh tay che vùng thân. wb09 người lớn cúi nên không đủ bằng chứng vai–hông. wb12 và wb15 người lớn dùng unknown do phần thân và hông bị che.,Trần Thu Huyền (tổng hợp có hỗ trợ đối chiếu); Chu Tuấn Ngọc và Ninh Hải Nam (bằng chứng từng phần)
+6,Item đủ cỡ và không phải bộ phận xe?,yes,wb10 có hai item riêng ở S3 và S5 sau khi tăng sáng để đối chiếu. Ba lô wb16 và wb19 là item S3.,Trần Thu Huyền (tổng hợp QC nhóm có hỗ trợ đối chiếu)
+7,Box ôm phần nhìn thấy và occluded đúng?,yes,Đã rà box ở 20 ảnh trên ảnh gốc. wb08 và wb09 giữ occluded=false cho người lớn vì phần trong khung nhìn thấy được. Chân hoặc tay bị cắt ở rìa ảnh xử lý theo biên ảnh.,Trần Thu Huyền (tổng hợp có hỗ trợ đối chiếu); Chu Tuấn Ngọc và Lê Tiến Bình (bằng chứng từng phần)
+8,Đã lưu và export XML đủ thuộc tính?,yes,Bốn XML ghép từ export CVAT theo phiên bản 1.1. Mỗi bản OMS có 20 ảnh và mỗi bản Pose có 8 ảnh. Đã kiểm schema và thuộc tính.,Lê Tiến Bình (đầu mối xuất XML); Trần Thu Huyền (tổng hợp và kiểm tra hồ sơ)

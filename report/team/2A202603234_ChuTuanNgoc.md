@@ -9,15 +9,20 @@ Chu Tuấn Ngọc · 2A202603234
 | OMS, job 2 | wb06, wb07, wb08, wb09, wb10 | Gán box từ ảnh trống và điền thuộc tính theo guideline. |
 | Pose, job 2 | wb08, wb09, wb13, wb20 | Kiểm phạm vi từng người. Gán skeleton 17 điểm cho người có ít nhất 6 điểm visible và ít nhất một mốc đầu visible hoặc occluded. Thuộc tính seat phải khớp box OMS. |
 
-Tên ảnh đầy đủ theo mẫu `d22_wbXX.jpg`. Đã kiểm tên, kích thước và SHA-256 của cả chín ảnh liên quan theo [manifest ca chiều](../../qc/pack_manifest.jsonl). Số job tương ứng với cách chia theo tên ảnh trong đề. Xác nhận danh sách ảnh khi mở job trên CVAT.
+Tên ảnh đầy đủ theo mẫu `d22_wbXX.jpg`. Hai task dùng chung ảnh wb08 và wb09, nên phần việc gồm bảy JPEG khác nhau. Tên, kích thước và SHA-256 đã được đối chiếu với [manifest ca chiều](../../qc/pack_manifest.jsonl).
 
 ## Đóng góp và kiểm chéo
 
 - `d22_wb15.jpg` — đối chiếu OMS lượt đầu của Nam với lượt độc lập của Huyền.
 - `d22_wb17.jpg` — đối chiếu OMS lượt đầu của Huyền với lượt độc lập của Nam.
 
-Mở hai bản sau khi cả hai người đã export. So số box, lớp, ghế, tuổi, belt và phần hình nhìn thấy. Sau khi đối chiếu ảnh gốc, ghi vấn đề, quyết định, lý do và tên người kiểm vào review log của nhóm. Kết quả gán và review đang chờ thực hiện trên CVAT.
+Hai lượt OMS wb15 và wb17 đã được đối chiếu từ các XML bàn giao. Bản cuối giữ một box trẻ ở mỗi ảnh, bật `can_review`, dùng S5 cho trẻ wb15 và S3 cho trẻ wb17. Trẻ wb15 và wb17 giữ `belt=unknown` khi thiếu bằng chứng. [Review log nhóm](../../qc/review_log.csv)
 
 ## Bằng chứng
 
-Bổ sung tên ảnh và ID annotation từ CVAT, cùng dòng review log liên quan sau khi hoàn thành. Với ca pose chưa đủ phạm vi, ghi số điểm visible, trạng thái mốc đầu và lý do.
+- Bản OMS gửi QC có 5 ảnh wb06–wb10, 8 box, 0 ERROR và một `R_PENDING` ở box trẻ wb08. Bản Pose gửi QC có 4 ảnh và 4 skeleton, checker không báo lỗi schema.
+- wb08 có trẻ S3 và người lớn S5. Bản chung đổi belt người lớn thành `not_fastened`. wb09 giữ `unknown` do phần vai–hông không quan sát đủ.
+- wb10 đã chỉnh mép dưới box túi S3 và thêm item tối ở S5. Review cuối ghi bổ sung các mốc tai nhìn rõ trên wb08, wb09 và wb20.
+- wb13 giữ box trẻ S3 trong OMS. Ảnh Pose có 0 skeleton vì vùng đầu tối và bị che, chưa có đủ mốc đầu và số điểm visible.
+
+Các kết luận cuối được tổng hợp từ XML và phiếu QC đã bàn giao, với hỗ trợ kiểm ảnh và checker của Codex.

@@ -1,5 +1,17 @@
-image,issue,status,reason,reviewer
-d22_wb01.jpg,Độ chính xác mốc Pose,open,Ảnh tối. Cần người review xác nhận các mốc đầu và khớp đã ước lượng.,
-d22_wb05.jpg,Phạm vi Pose cho box person số 7,open,Tay cầm ghế trẻ che phần mặt. Chưa đủ căn cứ xác định mốc đầu ID 1–5. Giữ box OMS.,
-d22_wb11.jpg,E_SEAT_LAYOUT,open,Bản xuất CVAT hiện đặt S1 cho box person. Cần xác định vị trí hông trên ảnh để chọn ghế hợp lệ.,
-d22_wb14.jpg,R_DUP_SEAT,open,Bản xuất CVAT có hai person cùng ghế S3. Cần đối chiếu ảnh và bản gán trước khi kết luận.,
+﻿image,issue,status,reason,reviewer
+d22_wb01.jpg,Độ chính xác mốc Pose,confirmed,Có sáu điểm chi trên nhìn được. Giữ mốc đầu và hông ước lượng ở occluded do vùng mặt tối. Tọa độ mốc đầu có độ tin cậy thấp.,Lê Tiến Bình (bằng chứng Pose); Trần Thu Huyền (tổng hợp có hỗ trợ đối chiếu)
+d22_wb05.jpg,Phạm vi Pose cho box person số 7,confirmed,Tay cầm ghế cắt ngang mặt. Xác định được khoảng bốn điểm cổ tay và cổ chân; chưa đủ mốc đầu ID 1–5 và chưa đạt sáu visible. Giữ box OMS và để ảnh Pose không có skeleton.,Lê Tiến Bình (bằng chứng phạm vi Pose); Trần Thu Huyền (tổng hợp có hỗ trợ đối chiếu)
+d22_wb11.jpg,E_SEAT_LAYOUT,fixed,Bản của Nam và Huyền đều xác nhận hai người ở S3 và S5. XML sau review dùng S3 và S5.,Trần Thu Huyền (tổng hợp hai bản OMS có hỗ trợ đối chiếu)
+d22_wb14.jpg,R_DUP_SEAT,fixed,Ảnh có một người ở S3. XML sau review giữ một box theo bản của Nam.,Ninh Hải Nam (bản OMS đã sửa); Trần Thu Huyền (tổng hợp có hỗ trợ đối chiếu)
+d22_wb08.jpg,Belt người lớn S5 và cờ can_review của trẻ,fixed,XML sau review dùng not_fastened cho người lớn và giữ can_review=true cho trẻ S3.,Trần Thu Huyền (review chéo có hỗ trợ)
+d22_wb08.jpg,Pose khác seat và mốc tai hông gối,fixed,Giữ S3/S5 và hai cổ chân người lớn outside. Bổ sung tai phải ảnh ID 4 cho cả hai người. Giữ các điểm hông gối theo bản chính sau khi đối chiếu vị trí trên ảnh.,Trần Thu Huyền (review chéo có hỗ trợ)
+d22_wb09.jpg,Belt và occluded người lớn S5,confirmed,Giữ belt unknown vì người cúi và không thấy đủ đường vai–hông. Giữ occluded=false cho box người và bổ sung tai trái ảnh ID 5.,Chu Tuấn Ngọc (bằng chứng QC); Trần Thu Huyền (tổng hợp có hỗ trợ đối chiếu)
+d22_wb10.jpg,Thiếu item S5 và box túi S3 cần nới,fixed,Ảnh tăng sáng cho thấy vật riêng trên S5. Đã thêm box item và nới mép dưới box túi S3 theo phần nhìn thấy.,Chu Tuấn Ngọc (bằng chứng QC); Trần Thu Huyền (tổng hợp có hỗ trợ đối chiếu)
+d22_wb13.jpg,Cờ can_review và phạm vi Pose,confirmed,"Hai lượt có 0 skeleton. Hai mốc cổ chân tương đối rõ, vùng đầu tối và bị thành ghế che, chưa đủ mốc đầu và sáu visible. Giữ box trẻ OMS với can_review=true.",Trần Thu Huyền (gán độc lập và tổng hợp có hỗ trợ đối chiếu)
+d22_wb15.jpg,Cờ can_review của trẻ S5,fixed,Đã bật cờ trên box trẻ S5. Giữ belt unknown từ bản Nam khi chưa đủ căn cứ.,Trần Thu Huyền (tổng hợp hai bản OMS có hỗ trợ đối chiếu)
+d22_wb17.jpg,Box trẻ S3 và cờ can_review,fixed,Cả hai lượt có trẻ S3. Bản sau review giữ một box trẻ và bật can_review.,Trần Thu Huyền (QC và tổng hợp có hỗ trợ đối chiếu)
+d22_wb18.jpg,Box trẻ và ghế trẻ bị trùng trong export QC,fixed,Giữ một box trẻ S3 và box ghế S5 đã thu gọn của Huyền.,Trần Thu Huyền (QC prelabel có hỗ trợ đối chiếu)
+d22_wb20.jpg,Box trẻ trùng và seat của OMS và Pose,fixed,Giữ một box trẻ S5 trong OMS và skeleton S5 theo bản Ngọc.,Trần Thu Huyền (QC và review chéo có hỗ trợ)
+d22_wb20.jpg,Trạng thái tai và tọa độ cổ chân Pose,fixed,Giữ skeleton S5 và cổ chân theo ranh giới giày và ống quần trên bản chính. Bổ sung tai trái ảnh ID 5 và giữ hông ID 12 occluded.,Trần Thu Huyền (QC và review chéo có hỗ trợ)
+d22_wb12.jpg,Belt người lớn S3,fixed,Bàn tay và cánh tay che vùng ngực nên XML sau review dùng unknown.,Ninh Hải Nam (bản OMS chính); Trần Thu Huyền (tổng hợp có hỗ trợ đối chiếu)
+d22_wb15.jpg,Belt người lớn S3,fixed,Người nghiêng ra khỏi khung và vùng vai–hông không quan sát đủ nên XML sau review dùng unknown.,Trần Thu Huyền (tổng hợp hai bản OMS có hỗ trợ đối chiếu)

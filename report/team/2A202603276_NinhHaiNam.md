@@ -42,3 +42,7 @@ Người kiểm: Ninh Hải Nam. Các câu dưới đây phản ánh phần đã
 | 8. Đã lưu và export CVAT for images 1.1, không mất thuộc tính? | Yes     | Các XML export đọc và chuẩn hóa được; hai bản OMS có 0 ERROR cấu trúc, bản Pose có 0 ERROR.                                                                                                                                                                            | Không có lỗi định dạng đang mở theo checker.                              |
 
 XML export không có ID riêng trên phần tử `<box>`. Vị trí box được chỉ bằng tên ảnh, nhãn, seat và cờ/cảnh báo tương ứng; không tạo ID thay thế.
+
+## Đối chiếu khi ghép bản nhóm
+
+Các mục đang mở trong bảng trên mô tả thời điểm Nam bàn giao. Review cuối đã bật cờ `can_review` cho trẻ wb13 và wb15, xác nhận item hộp giấy trên wb12 và wb13, và dùng `belt=unknown` cho người lớn wb12 và wb15 do vùng vai–hông không quan sát đủ. Các kết luận được ghi trong [phiếu QC](../../qc/qc_form.csv) và [review log](../../qc/review_log.csv).
